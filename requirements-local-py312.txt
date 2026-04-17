@@ -1,0 +1,9 @@
+streamlit==1.36.0
+
+# Local run on Windows Python 3.12.x
+tensorflow==2.16.2
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+Pillow==10.4.0
+
+protobuf==4.25.3
